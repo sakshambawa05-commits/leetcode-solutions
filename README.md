@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0033-search-in-rotated-sorted-array](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0033-search-in-rotated-sorted-array) |
 | [0075-sort-colors](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 ## Two Pointers
 |  |
 | ------- |
@@ -18,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0027-remove-element) |
 | [0031-next-permutation](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 ## Greedy
 |  |
 | ------- |
@@ -30,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0075-sort-colors) |
+| [0088-merge-sorted-array](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0088-merge-sorted-array) |
 ## Quicksort
 |  |
 | ------- |
