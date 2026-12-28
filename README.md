@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0031-next-permutation](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0031-next-permutation) |
 | [0075-sort-colors](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0088-merge-sorted-array) |
+| [0567-permutation-in-string](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0567-permutation-in-string) |
 ## Greedy
 |  |
 | ------- |
@@ -41,4 +42,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0075-sort-colors) |
+## Hash Table
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0567-permutation-in-string) |
+## String
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0567-permutation-in-string) |
+## Sliding Window
+|  |
+| ------- |
+| [0567-permutation-in-string](https://github.com/sakshambawa05-commits/leetcode-solutions/tree/master/0567-permutation-in-string) |
 <!---LeetCode Topics End-->
